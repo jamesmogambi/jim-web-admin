@@ -101,6 +101,13 @@ a {
   margin-bottom: 40px;
 }
 
+.profile-pic {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
 .availability {
   font-size: 10px;
   letter-spacing: 1.4px;
@@ -384,6 +391,10 @@ a {
 
 .project-three {
   background: #c7c6d5;
+}
+
+.project-four {
+  background: #d9c8b4;
 }
 
 .mockup-window {
