@@ -28,24 +28,24 @@ A modern, performant portfolio website showcasing my work as a **Web Content Man
 
 ### What I Do
 
-| Service | Description |
-|---------|-------------|
-| **Website Development** | Clean, responsive, user-friendly websites with modern web technologies |
-| **Content Management** | Updating content, uploading images, formatting pages, organizing information |
-| **Website Maintenance** | Keeping sites fresh, functional, consistent, and easy to navigate |
-| **E-commerce Specialist** | Managing product catalogs, optimizing listings, growing store traffic |
-| **Generative AI** | Building AI-powered features to automate content and enhance search |
+| Service                   | Description                                                                  |
+| ------------------------- | ---------------------------------------------------------------------------- |
+| **Website Development**   | Clean, responsive, user-friendly websites with modern web technologies       |
+| **Content Management**    | Updating content, uploading images, formatting pages, organizing information |
+| **Website Maintenance**   | Keeping sites fresh, functional, consistent, and easy to navigate            |
+| **E-commerce Specialist** | Managing product catalogs, optimizing listings, growing store traffic        |
+| **Generative AI**         | Building AI-powered features to automate content and enhance search          |
 
 ---
 
 ## Featured Projects
 
-| # | Project | Category | Tech Highlights | Live | Case Study |
-|---|---------|----------|-----------------|------|------------|
-| 01 | **Cabs & More** | Landing Page / E-commerce | Next.js 16, Sanity CMS, SEO, Google Maps | [View](https://www.cabsandmore.online/) | [QA Checklist](https://docs.google.com/document/d/1qSp5CkCEi1L0XD7GZKr4cmEAc-jiUPyB/edit) |
-| 02 | **Kinly Waitlist** | Landing Page | 100/100 PageSpeed, WCAG 2.1 AA, CSP/HSTS | [View](https://kinly-waitlist.vercel.app/) | [QA Checklist](https://drive.google.com/file/d/1F4J4KfWHI6Cq-Drwlt7j69v3rH-qaiYn/view) |
-| 03 | **Peach Cars** | E-commerce & Car Dealership | Next.js 15, React 19, Sanity CMS, Clerk Auth, Tailwind | [View](https://peach-cars-rose.vercel.app/) | [QA Checklist](https://docs.google.com/document/d/1XsyCOJbI3J77Q42cmWd8FINU3p7jr9KZ/edit) |
-| 04 | **SEO Cleanup — Peach Cars** | SEO & Performance | SEO Meta Plugin, SERP Analysis, Core Web Vitals | [View](https://peach-cars-rose.vercel.app/seo-cleanup) | [QA Checklist](https://peach-cars-rose.vercel.app/seo-cleanup) |
+| #   | Project                      | Category                    | Tech Highlights                                        | Live                                                   | Case Study                                                                                |
+| --- | ---------------------------- | --------------------------- | ------------------------------------------------------ | ------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
+| 01  | **Cabs & More**              | Landing Page / E-commerce   | Next.js 16, Sanity CMS, SEO, Google Maps               | [View](https://www.cabsandmore.online/)                | [QA Checklist](https://docs.google.com/document/d/1qSp5CkCEi1L0XD7GZKr4cmEAc-jiUPyB/edit) |
+| 02  | **Kinly Waitlist**           | Landing Page                | 100/100 PageSpeed, WCAG 2.1 AA, CSP/HSTS               | [View](https://kinly-waitlist.vercel.app/)             | [QA Checklist](https://drive.google.com/file/d/1F4J4KfWHI6Cq-Drwlt7j69v3rH-qaiYn/view)    |
+| 03  | **Peach Cars**               | E-commerce & Car Dealership | Next.js 15, React 19, Sanity CMS, Clerk Auth, Tailwind | [View](https://peach-cars-rose.vercel.app/)            | [QA Checklist](https://docs.google.com/document/d/1XsyCOJbI3J77Q42cmWd8FINU3p7jr9KZ/edit) |
+| 04  | **SEO Cleanup — Peach Cars** | SEO & Performance           | SEO Meta Plugin, SERP Analysis, Core Web Vitals        | [View](https://peach-cars-rose.vercel.app/seo-cleanup) | [QA Checklist](https://peach-cars-rose.vercel.app/seo-cleanup)                            |
 
 ---
 
@@ -100,12 +100,12 @@ Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
 
 ### Available Scripts
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start development server with Turbopack |
-| `npm run build` | Build for production |
-| `npm run start` | Start production server |
-| `npm run lint` | Run ESLint |
+| Command         | Description                             |
+| --------------- | --------------------------------------- |
+| `npm run dev`   | Start development server with Turbopack |
+| `npm run build` | Build for production                    |
+| `npm run start` | Start production server                 |
+| `npm run lint`  | Run ESLint                              |
 
 ---
 
@@ -155,5 +155,5 @@ This project is for portfolio demonstration purposes. All project content and ca
 
 <div align="center">
   <p>Designed & developed with intention.</p>
-  <p>© 2026 James Mogambi</p>
+  <p>© 2027 James Mogambi</p>
 </div>

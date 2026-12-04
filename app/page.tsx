@@ -581,7 +581,7 @@ export default function Home() {
 
         <p>Designed &amp; developed with intention.</p>
 
-        <span>© 2026</span>
+        <span>© 2027</span>
       </footer>
     </main>
   );
