@@ -166,7 +166,11 @@ export default function Home() {
       </nav>
 
       {/* HERO SECTION */}
-      <section className="hero section-padding" id="home" aria-labelledby="hero-title">
+      <section
+        className="hero section-padding"
+        id="home"
+        aria-labelledby="hero-title"
+      >
         <div className="hero-bg" aria-hidden="true">
           <div className="hero-gradient"></div>
           <div className="hero-grid"></div>
@@ -236,7 +240,11 @@ export default function Home() {
       </section>
 
       {/* ABOUT SECTION */}
-      <section className="about section-padding" id="about" aria-labelledby="about-title">
+      <section
+        className="about section-padding"
+        id="about"
+        aria-labelledby="about-title"
+      >
         <div className="section-label">
           <span>01 / ABOUT ME</span>
           <span>A LITTLE INTRODUCTION</span>
@@ -268,7 +276,11 @@ export default function Home() {
       </section>
 
       {/* SERVICES SECTION */}
-      <section className="services section-padding" id="services" aria-labelledby="services-title">
+      <section
+        className="services section-padding"
+        id="services"
+        aria-labelledby="services-title"
+      >
         <div className="section-label">
           <span>02 / WHAT I DO</span>
           <span>MY SERVICES</span>
@@ -282,7 +294,11 @@ export default function Home() {
 
         <div className="services-list" role="list">
           {services.map((service) => (
-            <article className="service-item" key={service.number} role="listitem">
+            <article
+              className="service-item"
+              key={service.number}
+              role="listitem"
+            >
               <span className="service-number">{service.number}</span>
 
               <div className="service-icon" aria-hidden="true">
@@ -294,14 +310,20 @@ export default function Home() {
                 <p>{service.description}</p>
               </div>
 
-              <span className="service-arrow" aria-hidden="true">↗</span>
+              <span className="service-arrow" aria-hidden="true">
+                ↗
+              </span>
             </article>
           ))}
         </div>
       </section>
 
       {/* PROJECTS SECTION */}
-      <section className="projects section-padding" id="projects" aria-labelledby="projects-title">
+      <section
+        className="projects section-padding"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
         <div className="section-label">
           <span>03 / SELECTED WORK</span>
           <span>MY PROJECTS</span>
@@ -320,7 +342,11 @@ export default function Home() {
 
         <div className="projects-grid" role="list">
           {projects.map((project) => (
-            <article className="project-card" key={project.number} role="listitem">
+            <article
+              className="project-card"
+              key={project.number}
+              role="listitem"
+            >
               <div className="project-thumbnail">
                 <ProjectThumbnail
                   thumbnail={project.thumbnail}
@@ -341,7 +367,9 @@ export default function Home() {
                       <span key={tech}>{tech}</span>
                     ))}
                     {project.tech.length > 5 && (
-                      <span className="tech-more">+{project.tech.length - 5} more</span>
+                      <span className="tech-more">
+                        +{project.tech.length - 5} more
+                      </span>
                     )}
                   </div>
                 </div>
@@ -368,7 +396,8 @@ export default function Home() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      View publishing checklist <span aria-hidden="true">↗</span>
+                      View publishing checklist{" "}
+                      <span aria-hidden="true">↗</span>
                     </a>
                   )}
                 </div>
@@ -379,7 +408,11 @@ export default function Home() {
       </section>
 
       {/* SKILLS SECTION */}
-      <section className="skills section-padding" id="skills" aria-labelledby="skills-title">
+      <section
+        className="skills section-padding"
+        id="skills"
+        aria-labelledby="skills-title"
+      >
         <div className="section-label">
           <span>04 / MY TOOLKIT</span>
           <span>SKILLS & TECHNOLOGIES</span>
@@ -393,9 +426,9 @@ export default function Home() {
           </h2>
 
           <p>
-            I&apos;m growing my skills across development and content management,
-            combining technical knowledge with creativity and attention to
-            detail.
+            I&apos;m growing my skills across development and content
+            management, combining technical knowledge with creativity and
+            attention to detail.
           </p>
 
           <div className="skills-grid" role="list">
@@ -403,7 +436,9 @@ export default function Home() {
               <div className="skill-item" key={skill} role="listitem">
                 <span className="skill-number">0{index + 1}</span>
                 <h3>{skill}</h3>
-                <span className="skill-plus" aria-hidden="true">↗</span>
+                <span className="skill-plus" aria-hidden="true">
+                  ↗
+                </span>
               </div>
             ))}
           </div>
@@ -411,7 +446,11 @@ export default function Home() {
       </section>
 
       {/* CONTACT SECTION */}
-      <section className="contact section-padding" id="contact" aria-labelledby="contact-title">
+      <section
+        className="contact section-padding"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
         <div className="section-label">
           <span>05 / GET IN TOUCH</span>
           <span>LET&apos;S CONNECT</span>
@@ -432,8 +471,8 @@ export default function Home() {
           </h2>
 
           <p>
-            I&apos;m open to opportunities, collaborations, and projects where I can
-            contribute, learn, and grow.
+            I&apos;m open to opportunities, collaborations, and projects where I
+            can contribute, learn, and grow.
           </p>
 
           <a href="mailto:mugambijames96@gmail.com" className="contact-button">
@@ -448,21 +487,46 @@ export default function Home() {
             rel="noopener noreferrer"
             aria-label="LinkedIn profile"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
             </svg>
             LinkedIn
           </a>
 
-          <a href="https://github.com/jamesmogambi" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+          <a
+            href="https://github.com/jamesmogambi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
             </svg>
             GitHub
           </a>
 
           <a href="mailto:mugambijames96@gmail.com" aria-label="Email">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
               <polyline points="22,6 12,13 2,6" />
             </svg>
@@ -472,7 +536,11 @@ export default function Home() {
       </section>
 
       {/* EDUCATION & CERTIFICATIONS */}
-      <section className="education section-padding" id="education" aria-labelledby="education-title">
+      <section
+        className="education section-padding"
+        id="education"
+        aria-labelledby="education-title"
+      >
         <div className="section-label">
           <span>06 / EDUCATION</span>
           <span>LEARNING & CERTIFICATIONS</span>
@@ -481,16 +549,15 @@ export default function Home() {
           Education & <span>Certifications.</span>
         </h2>
         <ul className="education-list">
-          <li>
-            Attended University of Eldoret, Computer Science (2016 to 2022)
-          </li>
+          <li>Attended University of Eldoret, Computer Science</li>
           <li>
             <a
               href="https://coursera.org/share/a3a2883681e4192c138058d81bbb6342"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Digital Marketing Specialization Certification <span aria-hidden="true">↗</span>
+              Digital Marketing Specialization Certification{" "}
+              <span aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
@@ -499,7 +566,8 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Data Protection & the TCF Certification <span aria-hidden="true">↗</span>
+              Data Protection & the TCF Certification{" "}
+              <span aria-hidden="true">↗</span>
             </a>
           </li>
         </ul>
@@ -522,33 +590,86 @@ export default function Home() {
 function getServiceIcon(name: string) {
   const icons: Record<string, React.ReactNode> = {
     code: (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
         <polyline points="16 18 22 12 16 6" />
         <polyline points="8 6 2 12 8 18" />
       </svg>
     ),
     edit: (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
         <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
         <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
       </svg>
     ),
     wrench: (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-        <path d="M14.7 16.2 19 20.5 17.74 21.74a10 10 0 1 1-1.58-1.56L20.5 19 16.2 14.7" />
-        <path d="M11.5 15.5l3.5-3.5a2 2 0 0 1 2.83 0L17 14.5" />
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M17 14.5l-3.5 3.5a2 2 0 0 1-2.83 0L7 11" />
+        <path d="M15 9l5 5" />
+        <path d="M21 9v10a2 2 0 0 1-2 2h-5" />
+        <path d="M9 21H4a2 2 0 0 1-2-2v-5" />
       </svg>
     ),
     "shopping-cart": (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
         <circle cx="9" cy="21" r="1" />
         <circle cx="20" cy="21" r="1" />
         <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
       </svg>
     ),
     sparkles: (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-        <path d="M12 3v2m0 14v2m9-9h-2M5 12H3m12.55-5.45a2.828 2.828 0 0 1 0 4M8.45 15.55a2.828 2.828 0 0 1 0 4M8.45 8.45a2.828 2.828 0 0 1 4 0m11.31-2.82a2.828 2.828 0 0 1 0 4" />
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 3v2m0 14v2m9-9h-2M5 12H3" />
+        <path d="M18.7 7.7a2.83 2.83 0 0 1 0 4M7.7 16.3a2.83 2.83 0 0 1 0 4M7.7 7.7a2.83 2.83 0 0 1 4 0M16.3 16.3a2.83 2.83 0 0 1 0 4" />
       </svg>
     ),
   };
