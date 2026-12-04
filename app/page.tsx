@@ -184,7 +184,15 @@ export default function Home() {
             OPEN TO OPPORTUNITIES
           </span>
 
-          <span className="hero-location">WEB · CONTENT · DIGITAL</span>
+          <div className="hero-decoration" aria-hidden="true">
+            <div className="decoration-circle">
+              <span>WEB</span>
+              <span>•</span>
+              <span>CONTENT</span>
+              <span>•</span>
+              <span>DIGITAL</span>
+            </div>
+          </div>
         </div>
 
         <h1 id="hero-title" className="hero-title">
