@@ -20,7 +20,7 @@ const projects = [
     link: "https://www.cabsandmore.online/",
     checklist:
       "https://docs.google.com/document/d/1qSp5CkCEi1L0XD7GZKr4cmEAc-jiUPyB/edit?usp=sharing&ouid=102002810644866471518&rtpof=true&sd=true",
-    thumbnail: "/projects/cabs-and-more.jpg",
+    thumbnail: "/thumbnails/cabs-and-more-thumbnail.png",
     thumbnailFallback: "linear-gradient(135deg, #4a7c59, #34a853)",
   },
   {
@@ -41,7 +41,7 @@ const projects = [
     link: "https://kinly-waitlist.vercel.app/",
     checklist:
       "https://drive.google.com/file/d/1F4J4KfWHI6Cq-Drwlt7j69v3rH-qaiYn/view?usp=sharing",
-    thumbnail: "/projects/kinly-waitlist.jpg",
+    thumbnail: "/thumbnails/kinly-thumbnail.png",
     thumbnailFallback: "linear-gradient(135deg, #e38f62, #d4a843)",
   },
   {
@@ -66,7 +66,7 @@ const projects = [
     link: "https://peach-cars-rose.vercel.app/",
     checklist:
       "https://docs.google.com/document/d/1XsyCOJbI3J77Q42cmWd8FINU3p7jr9KZ/edit?usp=sharing&ouid=102002810644866471518&rtpof=true&sd=true",
-    thumbnail: "/projects/peach-cars.jpg",
+    thumbnail: "/thumbnails/peach-cars-thumbnail.png",
     thumbnailFallback: "linear-gradient(135deg, #6d5bd8, #8b5cf6)",
   },
   {
@@ -90,7 +90,7 @@ const projects = [
     ],
     link: "https://peach-cars-rose.vercel.app/seo-cleanup",
     checklist: "https://peach-cars-rose.vercel.app/seo-cleanup",
-    thumbnail: "/projects/seo-cleanup.jpg",
+    thumbnail: "/thumbnails/peach-cars-seo-cleanup-thumbnail.png",
     thumbnailFallback: "linear-gradient(135deg, #e11d48, #ec4899)",
   },
 ];
