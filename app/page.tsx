@@ -1,3 +1,5 @@
+import { ProjectThumbnail } from "./components/ProjectThumbnail";
+
 const projects = [
   {
     number: "01",
@@ -18,8 +20,8 @@ const projects = [
     link: "https://www.cabsandmore.online/",
     checklist:
       "https://docs.google.com/document/d/1qSp5CkCEi1L0XD7GZKr4cmEAc-jiUPyB/edit?usp=sharing&ouid=102002810644866471518&rtpof=true&sd=true",
-    thumbnail: "/projects/cabs-and-more.svg",
-    gradient: "linear-gradient(135deg, #4a7c59, #34a853)",
+    thumbnail: "/projects/cabs-and-more.jpg",
+    thumbnailFallback: "linear-gradient(135deg, #4a7c59, #34a853)",
   },
   {
     number: "02",
@@ -39,8 +41,8 @@ const projects = [
     link: "https://kinly-waitlist.vercel.app/",
     checklist:
       "https://drive.google.com/file/d/1F4J4KfWHI6Cq-Drwlt7j69v3rH-qaiYn/view?usp=sharing",
-    thumbnail: "/projects/kinly-waitlist.svg",
-    gradient: "linear-gradient(135deg, #e38f62, #d4a843)",
+    thumbnail: "/projects/kinly-waitlist.jpg",
+    thumbnailFallback: "linear-gradient(135deg, #e38f62, #d4a843)",
   },
   {
     number: "03",
@@ -64,8 +66,8 @@ const projects = [
     link: "https://peach-cars-rose.vercel.app/",
     checklist:
       "https://docs.google.com/document/d/1XsyCOJbI3J77Q42cmWd8FINU3p7jr9KZ/edit?usp=sharing&ouid=102002810644866471518&rtpof=true&sd=true",
-    thumbnail: "/projects/peach-cars.svg",
-    gradient: "linear-gradient(135deg, #6d5bd8, #8b5cf6)",
+    thumbnail: "/projects/peach-cars.jpg",
+    thumbnailFallback: "linear-gradient(135deg, #6d5bd8, #8b5cf6)",
   },
   {
     number: "04",
@@ -88,8 +90,8 @@ const projects = [
     ],
     link: "https://peach-cars-rose.vercel.app/seo-cleanup",
     checklist: "https://peach-cars-rose.vercel.app/seo-cleanup",
-    thumbnail: "/projects/seo-cleanup.svg",
-    gradient: "linear-gradient(135deg, #e11d48, #ec4899)",
+    thumbnail: "/projects/seo-cleanup.jpg",
+    thumbnailFallback: "linear-gradient(135deg, #e11d48, #ec4899)",
   },
 ];
 
@@ -312,58 +314,15 @@ export default function Home() {
           {projects.map((project) => (
             <article className="project-card" key={project.number} role="listitem">
               <div className="project-thumbnail">
-                <div
-                  className="thumbnail-image"
-                  style={{
-                    background: project.gradient,
-                  }}
-                  role="img"
-                  aria-label={`${project.title} project thumbnail`}
-                >
-                  <div className="thumbnail-overlay">
-                    <div className="thumbnail-content">
-                      <span className="thumbnail-category">{project.category}</span>
-                      <h4 className="thumbnail-title">{project.title}</h4>
-                    </div>
-                    <div className="thumbnail-actions">
-                      {project.link && (
-                        <a
-                          href={project.link}
-                          className="thumbnail-btn"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={`View ${project.title} live site`}
-                        >
-                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                            <polyline points="15 3 21 3 21 9" />
-                            <line x1="10" y1="14" x2="21" y2="3" />
-                          </svg>
-                          <span>Live Site</span>
-                        </a>
-                      )}
-                      {project.checklist && (
-                        <a
-                          href={project.checklist}
-                          className="thumbnail-btn secondary"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={`View ${project.title} publishing checklist`}
-                        >
-                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                            <polyline points="14 2 14 8 20 8" />
-                            <line x1="16" y1="13" x2="8" y2="13" />
-                            <line x1="16" y1="17" x2="8" y2="17" />
-                            <polyline points="10 9 9 9 8 9" />
-                          </svg>
-                          <span>Case Study</span>
-                        </a>
-                      )}
-                    </div>
-                  </div>
-                  <div className="thumbnail-number">PROJECT {project.number}</div>
-                </div>
+                <ProjectThumbnail
+                  thumbnail={project.thumbnail}
+                  thumbnailFallback={project.thumbnailFallback}
+                  title={project.title}
+                  category={project.category}
+                  number={project.number}
+                  link={project.link}
+                  checklist={project.checklist}
+                />
               </div>
 
               <div className="project-info">
