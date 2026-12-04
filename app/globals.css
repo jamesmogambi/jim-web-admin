@@ -841,6 +841,39 @@ img {
   transform: scale(1.05);
 }
 
+.thumbnail-hover-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+  z-index: 3;
+  background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.7) 100%);
+}
+
+.project-card:hover .thumbnail-hover-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.thumbnail-hover-overlay .thumbnail-overlay {
+  position: relative;
+  inset: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0;
+  opacity: 1;
+  transform: none;
+  transition: none;
+  z-index: auto;
+  height: auto;
+}
+
 .thumbnail-fallback {
   position: absolute;
   inset: 0;
