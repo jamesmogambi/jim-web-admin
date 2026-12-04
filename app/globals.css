@@ -1409,7 +1409,7 @@ img {
 .education-list li {
   font-size: 15px;
   line-height: 1.7;
-  color: var(--muted);
+  color: var(--foreground);
   padding-left: 24px;
   position: relative;
 }
@@ -1427,7 +1427,7 @@ img {
 }
 
 .education-list li a {
-  color: var(--foreground);
+  color: inherit;
   font-weight: 500;
   border-bottom: 1px solid transparent;
   transition: all 0.3s ease;
