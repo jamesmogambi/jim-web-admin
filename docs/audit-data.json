@@ -9,6 +9,10 @@
     "intro": "An independent review of the hotel's website, listing the ten fixes I would make first, ranked by impact on bookings and visibility.",
     "disclaimer": "This is an independent review for portfolio purposes. Observations are opportunities for improvement, not criticism. The site may have changed since the review date."
   },
+  "pageSpeedLinks": {
+    "mobile": "https://pagespeed.web.dev/analysis/https-www-kingfishernest-com/h932x19cridtahbhphtwk6?form_factor=mobile",
+    "desktop": "https://pagespeed.web.dev/analysis/https-www-kingfishernest-com/h932x19cridtahbhphtwk6?form_factor=desktop"
+  },
   "stats": [
     {
       "label": "Mobile LCP",
@@ -203,6 +207,30 @@
       "fix": "Add a text label to the menu button (for example aria-label='Open menu'), name the logo link 'Kingfisher Nest Hotel home', replace 'Slider' with real descriptions, update the room image names, and add lang='en' to the html tag.",
       "evidenceImage": "audit/11-alt-text.png",
       "evidenceCaption": "Lighthouse accessibility audit listing three images without alt text, plus six banners with the alt text 'Slider'",
+      "roadmap": "month"
+    },
+    {
+      "rank": 12,
+      "title": "Heading levels skip, weakening page structure",
+      "impact": "Low",
+      "category": "Accessibility",
+      "whatsWrong": "Lighthouse flags headings that are not in descending order. Room names and offer titles use H4, the 'Coming Soon' labels use H6 and the FAQ questions use H5, without the levels in between.",
+      "whyItMatters": "Screen reader users move through a page by headings. A jumbled outline makes it harder to understand the layout and find sections like rooms or restaurants.",
+      "fix": "Use one H1, H2 for each main section, H3 for items within it, and use styling, not heading levels, to control text size.",
+      "evidenceImage": "audit/12-heading-order.png",
+      "evidenceCaption": "Lighthouse heading order audit and the page's heading outline",
+      "roadmap": "later"
+    },
+    {
+      "rank": 13,
+      "title": "Avoidable page weight from images and third-party scripts",
+      "impact": "Medium",
+      "category": "Performance",
+      "whatsWrong": "PageSpeed estimates about 600 KiB of savings from images, where some files are still JPG and the hero banner is served larger than it displays. It also flags about 148 KiB of unused JavaScript, all from Google Tag Manager and an Ads tag, and about 30 KiB of unused CSS.",
+      "whyItMatters": "Every extra kilobyte slows loading on mobile data, which adds to the 4 s mobile LCP. If the site runs Google Ads, paid visitors also arrive at a slow page.",
+      "fix": "Convert images to WebP or AVIF with responsive sizes, review the tags in the Tag Manager container and delay non-essential ones until after the page loads, and remove unused CSS.",
+      "evidenceImage": "audit/13-page-weight.png",
+      "evidenceCaption": "PageSpeed image delivery and unused JavaScript diagnostics with estimated savings",
       "roadmap": "month"
     }
   ],
