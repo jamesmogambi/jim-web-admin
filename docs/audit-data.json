@@ -12,19 +12,19 @@
   "stats": [
     {
       "label": "Mobile LCP",
-      "value": "4 s",
+      "value": "6 s",
       "note": "Good is 2.5 s or under",
       "status": "poor"
     },
     {
       "label": "Mobile CLS",
-      "value": "0.57",
+      "value": "0.92",
       "note": "Good is 0.1 or under",
       "status": "poor"
     },
     {
       "label": "Mobile TTFB",
-      "value": "1.7 s",
+      "value": "1.9 s",
       "note": "Good is 0.8 s or under",
       "status": "poor"
     },
@@ -36,11 +36,12 @@
     }
   ],
   "pagespeedScores": {
-    "performance": null,
-    "accessibility": null,
-    "bestPractices": null,
+    "performance": 48,
+    "accessibility": 75,
+    "bestPractices": 85,
     "seo": null,
-    "screenshot": "images/pagespeed-scores.webp",
+    "agenticBrowsing": "0/4",
+    "screenshot": "audit/pagespeed-scores.png",
     "note": "Fill these in from the PageSpeed Insights mobile report."
   },
   "scope": {
@@ -76,60 +77,37 @@
       "title": "Slow mobile loading and shifting layout",
       "impact": "High",
       "category": "Performance",
-      "whatsWrong": "Real mobile users see a 4 s Largest Contentful Paint, a 0.57 layout shift score and a 1.7 s server response. The Core Web Vitals assessment fails.",
+      "whatsWrong": "Real mobile users see a 6 s Largest Contentful Paint, a 0.92 layout shift score and a 1.9 s server response. The Core Web Vitals assessment fails.",
       "whyItMatters": "Most guests browse on phones. Slow pages and jumping content cause mis-taps and abandoned bookings, and Google uses these signals in ranking.",
       "fix": "Compress and properly size the hero image, set width and height on all images, reserve space for the slider, and review hosting and caching.",
-      "evidenceImage": "images/01-mobile-speed.webp",
+      "evidenceImage": "audit/01-mobile-speed.png",
       "evidenceCaption": "PageSpeed Insights, mobile, 6 Dec 2026",
       "roadmap": "week"
     },
     {
       "rank": 2,
-      "title": "Unclear booking path",
-      "impact": "High",
-      "category": "UX",
-      "whatsWrong": "'Book Now' opens a modal, and 'Complete Booking' only jumps to a section of the homepage. Confirm what happens on mobile and whether the booking engine is easy to reach.",
-      "whyItMatters": "Booking is the main goal of the site. Every extra step or unclear button loses direct bookings to online travel agents.",
-      "fix": "Link Book Now straight to the booking engine with dates pre-filled, and test the full flow on a phone.",
-      "evidenceImage": "images/02-booking-path.webp",
-      "evidenceCaption": "Booking modal and the Complete Booking button",
-      "roadmap": "week"
-    },
-    {
-      "rank": 3,
-      "title": "Room cards lead nowhere",
-      "impact": "High",
-      "category": "UX",
-      "whatsWrong": "The five room cards (Nest Comfort to Nest Suite) have 'Check Details' links that point to '#', so nothing opens. 'View All' under the intro does the same.",
-      "whyItMatters": "Rooms are the product. Visitors who tap for details and get nothing are likely to leave or book elsewhere.",
-      "fix": "Link each card to its room page with photos, size, amenities and a Book button.",
-      "evidenceImage": "images/03-room-cards.webp",
-      "evidenceCaption": "Room cards with Check Details links pointing to #",
-      "roadmap": "week"
-    },
-    {
-      "rank": 4,
-      "title": "Faulty canonical tag and duplicate homepage URLs",
-      "impact": "Medium",
-      "category": "SEO",
-      "whatsWrong": "The canonical tag reads 'kingfishernest.com.php', which looks malformed. The homepage can also be reached at both the root and /index.php.",
-      "whyItMatters": "A wrong canonical can confuse search engines about which page to rank and dilute visibility for searches like 'hotels in Westlands'.",
-      "fix": "Set the canonical to https://www.kingfishernest.com/ and redirect /index.php to the root.",
-      "evidenceImage": "images/04-canonical.webp",
-      "evidenceCaption": "View Source showing the canonical tag",
-      "roadmap": "week"
-    },
-    {
-      "rank": 5,
       "title": "Unoptimised and poorly named images",
       "impact": "Medium",
       "category": "Performance",
       "whatsWrong": "The site mixes WebP with heavy JPG and PNG files (room cards, rooftop bar photos, amenity icons). Many filenames such as img-45646.jpg describe nothing.",
       "whyItMatters": "Large images are the most likely cause of the slow LCP, and descriptive filenames help image search.",
       "fix": "Convert to WebP or AVIF, resize to display size, lazy-load below the fold and rename files descriptively.",
-      "evidenceImage": "images/05-images.webp",
+      "evidenceImage": "audit/02-unoptimised-images.png",
       "evidenceCaption": "PageSpeed image diagnostics and DevTools Network panel",
       "roadmap": "month"
+    },
+
+    {
+      "rank": 3,
+      "title": "Faulty canonical tag and duplicate homepage URLs",
+      "impact": "Medium",
+      "category": "SEO",
+      "whatsWrong": "The homepage canonical tag points to 'https://www.kingfishernest.com.php/', which is not the hotel's address. [/index.php also loads separately with a 200 status.]",
+      "whyItMatters": "Google treats the canonical as a hint about which URL to rank. A wrong one sends mixed signals and can weaken visibility for searches like 'hotels in Westlands Nairobi'.",
+      "fix": "Set the canonical to https://www.kingfishernest.com/, [301-redirect /index.php to the root,] and update internal links to match.",
+      "evidenceImage": "audit/03-canonical.png",
+      "evidenceCaption": "SEO Meta plugin showing the canonical value, and the result of loading that URL",
+      "roadmap": "week"
     },
     {
       "rank": 6,
@@ -210,6 +188,6 @@
     "heading": "Want an audit like this for your business?",
     "text": "I review websites, rank the fixes by impact and help implement them.",
     "buttonLabel": "Get in touch",
-    "buttonUrl": "mailto:YOUR-EMAIL@example.com"
+    "buttonUrl": "mailto:mugambijames96@gmail.com"
   }
 }
