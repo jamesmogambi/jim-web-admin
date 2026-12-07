@@ -88,10 +88,32 @@ const projects = [
       "SEO",
       "PageSpeed Insights",
     ],
-    link: "https://peach-cars-rose.vercel.app/seo-cleanup",
-    checklist: "https://peach-cars-rose.vercel.app/seo-cleanup",
+    link: "https://peach-cars-nine.vercel.app/seo-cleanup",
+    checklist: "https://peach-cars-nine.vercel.app/seo-cleanup",
     thumbnail: "/thumbnails/peach-cars-seo-cleanup-thumbnail.png",
     thumbnailFallback: "linear-gradient(135deg, #e11d48, #ec4899)",
+  },
+  {
+    number: "05",
+    title: "Mini Website Audit — Kingfisher Nest Hotel",
+    category: "SEO & Performance Audit",
+    description:
+      "Independent website audit of Kingfisher Nest Hotel, WEstlands — ranked 13 fixes by impact on bookings and visibility, covering Core Web Vitals, SEO, accessibility, UX, and content. Includes PageSpeed scores, evidence screenshots, filterable findings, and a priority roadmap.",
+    tech: [
+      "PageSpeed Insights",
+      "Chrome DevTools ( Network)",
+      "SERP Analyst tool",
+      "SEO Meta plugin",
+      "WAVE accessibility extension",
+      "Broken link checker",
+      "View Source",
+    ],
+    link: "https://www.kingfishernest.com/",
+    checklist: "/audit",
+    liveLabel: "Audit Report",
+    checklistLabel: "Audit Report",
+    thumbnail: "/thumbnails/kingfisher-nest-mini-audit-thumbnail.png",
+    thumbnailFallback: "linear-gradient(135deg, #4a7c59, #34a853)",
   },
 ];
 
@@ -131,19 +153,35 @@ const services = [
       "Building AI-powered features and workflows using generative models to automate content, enhance search, and create smarter digital experiences.",
     icon: "sparkles",
   },
+  {
+    number: "06",
+    title: "Digital Marketing",
+    description:
+      "Driving traffic and conversions through SEO, content strategy, paid campaigns, and analytics to grow your online presence.",
+    icon: "marketing",
+  },
+  {
+    number: "07",
+    title: "UI/UX Design",
+    description:
+      "Crafting intuitive, visually engaging interfaces with user-centered design principles for seamless digital experiences.",
+    icon: "design",
+  },
 ];
 
 const skills = [
   "HTML5",
   "CSS3",
   "JavaScript",
-  "Responsive Design",
+  "Next.js",
   "CMS Management",
   "Content Editing",
   "SEO Basics",
   "Website Maintenance",
   "Kilo Code",
   "Claude AI",
+  "Google Analytics",
+  "Google Search Console",
 ];
 
 export default function Home() {
@@ -597,8 +635,8 @@ function getServiceIcon(name: string) {
         fill="none"
         stroke="currentColor"
         strokeWidth="1.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
+          strokeLinecap="round"
+          strokeLinejoin="round"
         aria-hidden="true"
       >
         <polyline points="16 18 22 12 16 6" />
@@ -613,8 +651,8 @@ function getServiceIcon(name: string) {
         fill="none"
         stroke="currentColor"
         strokeWidth="1.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
+          strokeLinecap="round"
+          strokeLinejoin="round"
         aria-hidden="true"
       >
         <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
@@ -622,21 +660,37 @@ function getServiceIcon(name: string) {
       </svg>
     ),
     wrench: (
+      // <svg
+      //   width="24"
+      //   height="24"
+      //   viewBox="0 0 24 24"
+      //   fill="none"
+      //   stroke="currentColor"
+      //   strokeWidth="1.5"
+      //   strokeLinecap="round"
+      //   strokeLinejoin="round"
+      //   aria-hidden="true"
+      // >
+      //   <path d="M17 14.5l-3.5 3.5a2 2 0 0 1-2.83 0L7 11" />
+      //   <path d="M15 9l5 5" />
+      //   <path d="M21 9v10a2 2 0 0 1-2 2h-5" />
+      //   <path d="M9 21H4a2 2 0 0 1-2-2v-5" />
+      // </svg>
       <svg
         width="24"
         height="24"
-        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
         fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.2"
         stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
+        // className="size-6"
       >
-        <path d="M17 14.5l-3.5 3.5a2 2 0 0 1-2.83 0L7 11" />
-        <path d="M15 9l5 5" />
-        <path d="M21 9v10a2 2 0 0 1-2 2h-5" />
-        <path d="M9 21H4a2 2 0 0 1-2-2v-5" />
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z"
+        />
       </svg>
     ),
     "shopping-cart": (
@@ -647,8 +701,8 @@ function getServiceIcon(name: string) {
         fill="none"
         stroke="currentColor"
         strokeWidth="1.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
+          strokeLinecap="round"
+          strokeLinejoin="round"
         aria-hidden="true"
       >
         <circle cx="9" cy="21" r="1" />
@@ -658,18 +712,50 @@ function getServiceIcon(name: string) {
     ),
     sparkles: (
       <svg
+        height={24}
+        width={24}
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456ZM16.894 20.567 16.5 21.75l-.394-1.183a2.25 2.25 0 0 0-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 0 0 1.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 0 0 1.423 1.423l1.183.394-1.183.394a2.25 2.25 0 0 0-1.423 1.423Z"
+        />
+      </svg>
+    ),
+    marketing: (
+      <svg
         width="24"
         height="24"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
         strokeWidth="1.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
+          strokeLinecap="round"
+          strokeLinejoin="round"
         aria-hidden="true"
       >
-        <path d="M12 3v2m0 14v2m9-9h-2M5 12H3" />
-        <path d="M18.7 7.7a2.83 2.83 0 0 1 0 4M7.7 16.3a2.83 2.83 0 0 1 0 4M7.7 7.7a2.83 2.83 0 0 1 4 0M16.3 16.3a2.83 2.83 0 0 1 0 4" />
+        <path d="M3 11l18-5v12L3 13v-2z" />
+        <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+      </svg>
+    ),
+    design: (
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
       </svg>
     ),
   };

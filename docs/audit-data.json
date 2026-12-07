@@ -5,7 +5,7 @@
     "businessType": "Hotel (Westlands, Nairobi)",
     "auditDate": "2026-12-06",
     "lastReviewed": "2026-12-06",
-    "auditor": "YOUR NAME",
+    "auditor": "James Mogambi",
     "intro": "An independent review of the hotel's website, listing the ten fixes I would make first, ranked by impact on bookings and visibility.",
     "disclaimer": "This is an independent review for portfolio purposes. Observations are opportunities for improvement, not criticism. The site may have changed since the review date."
   },
@@ -43,7 +43,7 @@
     "performance": 48,
     "accessibility": 75,
     "bestPractices": 85,
-    "seo": null,
+    "seo": 85,
     "agenticBrowsing": "0/4",
     "screenshot": "audit/pagespeed-scores.png",
     "note": "Fill these in from the PageSpeed Insights mobile report."

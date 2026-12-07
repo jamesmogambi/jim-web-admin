@@ -260,6 +260,32 @@ export default function AuditPage() {
         </div>
       </section>
 
+      <section className="pagespeed-links">
+        <div className="section-head">
+          <h2>PageSpeed Insights reports</h2>
+        </div>
+        <div className="links-grid">
+          <a
+            href={data.pageSpeedLinks.mobile}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="report-link"
+          >
+            <span className="report-label">Mobile report</span>
+            <span className="report-arrow">→</span>
+          </a>
+          <a
+            href={data.pageSpeedLinks.desktop}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="report-link"
+          >
+            <span className="report-label">Desktop report</span>
+            <span className="report-arrow">→</span>
+          </a>
+        </div>
+      </section>
+
       <section className="roadmap">
         <div className="section-head">
           <h2>Priority roadmap</h2>
