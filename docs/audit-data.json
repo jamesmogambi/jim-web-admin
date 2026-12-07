@@ -60,6 +60,8 @@
     "tools": [
       "PageSpeed Insights",
       "Chrome DevTools (Lighthouse, Network)",
+      "SERP Analyst tool",
+      "SEO Meta plugin",
       "WAVE accessibility extension",
       "Broken link checker",
       "View Source"
@@ -91,7 +93,7 @@
     {
       "rank": 2,
       "title": "Unoptimised and poorly named images",
-      "impact": "Medium",
+      "impact": "High",
       "category": "Performance",
       "whatsWrong": "The site mixes WebP with heavy JPG and PNG files (room cards, rooftop bar photos, amenity icons). Many filenames such as img-45646.jpg describe nothing.",
       "whyItMatters": "Large images are the most likely cause of the slow LCP, and descriptive filenames help image search.",
@@ -100,7 +102,6 @@
       "evidenceCaption": "PageSpeed image diagnostics and DevTools Network panel",
       "roadmap": "month"
     },
-
     {
       "rank": 3,
       "title": "Faulty canonical tag and duplicate homepage URLs",
@@ -128,7 +129,7 @@
     {
       "rank": 5,
       "title": "Long page title and repetitive keyword copy",
-      "impact": "Medium",
+      "impact": "High",
       "category": "SEO",
       "whatsWrong": "The page title is 76 characters, which is longer than the roughly 60 that search results usually show, and it repeats 'Westlands Nairobi' twice. The homepage intro also strings together many near-identical keyword phrases such as 'luxury hotels in Westlands Nairobi' and 'luxury hotels in Nairobi Kenya'.",
       "whyItMatters": "A cut-off title can reduce clicks from search, and repetitive keyword copy reads as unnatural to guests, which weakens trust at the first impression.",
@@ -140,7 +141,7 @@
     {
       "rank": 6,
       "title": "Weak alt text and accessibility gaps",
-      "impact": "Medium",
+      "impact": "High",
       "category": "Accessibility",
       "whatsWrong": "All four hero banners use the alt text 'Slider'. The Nairobi Gateway offer image has the alt text 'Women's Wednesday', and some room alt text does not match the room names.",
       "whyItMatters": "Screen reader users get no useful description, and search engines lose context for images.",
@@ -200,7 +201,7 @@
     {
       "rank": 11,
       "title": "Missing and generic image descriptions",
-      "impact": "Medium",
+      "impact": "High",
       "category": "Accessibility",
       "whatsWrong": "Lighthouse flags three images with no alt text, including the two icons inside the mobile menu button and the footer logo link. All six homepage banners use the generic alt text 'Slider', the Nairobi Gateway offer image is described as 'Women's Wednesday', and the five room images use old names such as 'Superior Studio'. The HTML element also has no language attribute.",
       "whyItMatters": "Screen reader users may not be able to identify the mobile menu button or the footer logo link, and they get no useful description of the hotel's main images. Search engines also lose context for image search.",

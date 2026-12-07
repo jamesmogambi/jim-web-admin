@@ -2032,3 +2032,35 @@ button:focus-visible {
     letter-spacing: -2px;
   }
 }
+
+
+.tools-heading {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 28px 0 14px;
+  color: var(--foreground);
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.tool-card {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--foreground);
+  transition: all 0.2s ease;
+}
+
+.tool-card:hover {
+  border-color: var(--orange-dark);
+  color: var(--orange-dark);
+  transform: translateY(-2px);
+}

@@ -86,8 +86,11 @@ export default function AuditPage() {
           {data.scope.devices.map((d) => (
             <span key={d} className="tag">{d}</span>
           ))}
+        </div>
+        <h3 className="tools-heading">Tools used</h3>
+        <div className="tools-grid">
           {data.scope.tools.map((t) => (
-            <span key={t} className="tag">{t}</span>
+            <div key={t} className="tool-card">{t}</div>
           ))}
         </div>
       </section>
