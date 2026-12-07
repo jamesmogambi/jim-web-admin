@@ -106,9 +106,9 @@
       "title": "Faulty canonical tag and duplicate homepage URLs",
       "impact": "Medium",
       "category": "SEO",
-      "whatsWrong": "The homepage canonical tag points to 'https://www.kingfishernest.com.php/', which is not the hotel's address. [/index.php also loads separately with a 200 status.]",
+      "whatsWrong": "The homepage canonical tag points to 'https://www.kingfishernest.com.php/', which is not the hotel's address. /index.php also loads separately with a 200 status.",
       "whyItMatters": "Google treats the canonical as a hint about which URL to rank. A wrong one sends mixed signals and can weaken visibility for searches like 'hotels in Westlands Nairobi'.",
-      "fix": "Set the canonical to https://www.kingfishernest.com/, [301-redirect /index.php to the root,] and update internal links to match.",
+      "fix": "Set the canonical to https://www.kingfishernest.com/, and update internal links to match.",
       "evidenceImage": "audit/03-canonical.png",
       "evidenceCaption": "SEO Meta plugin showing the canonical value, and the result of loading that URL",
       "roadmap": "week"
@@ -214,11 +214,11 @@
       "title": "Heading levels skip, weakening page structure",
       "impact": "Low",
       "category": "Accessibility",
-      "whatsWrong": "Lighthouse flags headings that are not in descending order. Room names and offer titles use H4, the 'Coming Soon' labels use H6 and the FAQ questions use H5, without the levels in between.",
+      "whatsWrong": "PageSpeed Insights flags headings that are not in descending order. Room names and offer titles use H4, the 'Coming Soon' labels use H6 and the FAQ questions use H5, without the levels in between.",
       "whyItMatters": "Screen reader users move through a page by headings. A jumbled outline makes it harder to understand the layout and find sections like rooms or restaurants.",
       "fix": "Use one H1, H2 for each main section, H3 for items within it, and use styling, not heading levels, to control text size.",
       "evidenceImage": "audit/12-heading-order.png",
-      "evidenceCaption": "Lighthouse heading order audit and the page's heading outline",
+      "evidenceCaption": "PageSpeed Insights heading order audit and the page's heading outline",
       "roadmap": "later"
     },
     {
