@@ -88,28 +88,10 @@ const projects = [
       "SEO",
       "PageSpeed Insights",
     ],
-    link: "https://peach-cars-nine.vercel.app/seo-cleanup",
-    checklist: "https://peach-cars-nine.vercel.app/seo-cleanup",
+    link: "https://peach-cars-rose.vercel.app/seo-cleanup",
+    checklist: "https://peach-cars-rose.vercel.app/seo-cleanup",
     thumbnail: "/thumbnails/peach-cars-seo-cleanup-thumbnail.png",
     thumbnailFallback: "linear-gradient(135deg, #e11d48, #ec4899)",
-  },
-  {
-    number: "05",
-    title: "Mini Website Audit — Kingfisher Nest Hotel, WEstlands",
-    category: "SEO & Performance Audit",
-    description:
-      "Independent mini website audit of kingfishernest.com covering PageSpeed, SEO, UX, content and accessibility, with a ranked findings list, priority roadmap and actionable fixes.",
-    tech: [
-      "PageSpeed Insights",
-      "Chrome DevTools",
-      "SERP Analysis",
-      "SEO Meta Plugin",
-      "Accessibility Review",
-    ],
-    link: "https://jim-web-admin.vercel.app/audit",
-    checklist: "https://jim-web-admin.vercel.app/audit",
-    thumbnail: "/thumbnails/kingfisher-nest-mini-audit-thumbnail.png",
-    thumbnailFallback: "linear-gradient(135deg, #6d5bd8, #8b5cf6)",
   },
 ];
 
