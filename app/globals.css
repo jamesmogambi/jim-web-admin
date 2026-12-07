@@ -1177,8 +1177,10 @@ img {
   padding-left: 16px;
 }
 
-.skill-item:nth-child(odd) {
-  border-right: 1px solid var(--border);
+@media (max-width: 900px) {
+  .services .section-heading {
+    margin: 70px 0 50px;
+  }
 }
 
 .skill-number {

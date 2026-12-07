@@ -63,7 +63,7 @@ const projects = [
       "Leaflet",
       "TypeScript",
     ],
-    link: "https://peach-cars-rose.vercel.app/",
+    link: "https://peach-cars-nine.vercel.app/",
     checklist:
       "https://docs.google.com/document/d/1XsyCOJbI3J77Q42cmWd8FINU3p7jr9KZ/edit?usp=sharing&ouid=102002810644866471518&rtpof=true&sd=true",
     thumbnail: "/thumbnails/peach-cars-thumbnail.png",

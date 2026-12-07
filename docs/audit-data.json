@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "title": "Mini Website Audit: Kingfisher Nest Hotel, Nairobi",
+    "siteUrl": "https://www.kingfishernest.com/",
+    "businessType": "Hotel (Westlands, Nairobi)",
+    "auditDate": "2026-12-06",
+    "lastReviewed": "2026-12-06",
+    "auditor": "YOUR NAME",
+    "intro": "An independent review of the hotel's website, listing the ten fixes I would make first, ranked by impact on bookings and visibility.",
+    "disclaimer": "This is an independent review for portfolio purposes. Observations are opportunities for improvement, not criticism. The site may have changed since the review date."
+  },
+  "pageSpeedLinks": {
+    "mobile": "https://pagespeed.web.dev/analysis/https-www-kingfishernest-com/h932x19cridtahbhphtwk6?form_factor=mobile",
+    "desktop": "https://pagespeed.web.dev/analysis/https-www-kingfishernest-com/h932x19cridtahbhphtwk6?form_factor=desktop"
+  },
+  "stats": [
+    {
+      "label": "Mobile LCP",
+      "value": "6 s",
+      "note": "Good is 2.5 s or under",
+      "status": "poor"
+    },
+    {
+      "label": "Mobile CLS",
+      "value": "0.92",
+      "note": "Good is 0.1 or under",
+      "status": "poor"
+    },
+    {
+      "label": "Mobile TTFB",
+      "value": "1.9 s",
+      "note": "Good is 0.8 s or under",
+      "status": "poor"
+    },
+    {
+      "label": "Issues found",
+      "value": "10",
+      "note": "Ranked by impact",
+      "status": "info"
+    }
+  ],
+  "pagespeedScores": {
+    "performance": 48,
+    "accessibility": 75,
+    "bestPractices": 85,
+    "seo": null,
+    "agenticBrowsing": "0/4",
+    "screenshot": "audit/pagespeed-scores.png",
+    "note": "Fill these in from the PageSpeed Insights mobile report."
+  },
+  "scope": {
+    "pagesReviewed": [
+      "Homepage",
+      "Rooms (room.php)",
+      "Restaurants (dine.php)",
+      "Offers (offers.php)",
+      "Contact (contact-us.php)"
+    ],
+    "devices": ["Mobile (primary)", "Desktop"],
+    "tools": [
+      "PageSpeed Insights",
+      "Chrome DevTools (Lighthouse, Network)",
+      "SERP Analyst tool",
+      "SEO Meta plugin",
+      "WAVE accessibility extension",
+      "Broken link checker",
+      "View Source"
+    ]
+  },
+  "strengths": [
+    {
+      "title": "Always-visible contact options",
+      "detail": "A sticky bar offers Enquire, Phone Call and WhatsApp, which makes it easy for guests to reach the hotel from any page."
+    },
+    {
+      "title": "INP is healthy",
+      "detail": "Interaction to Next Paint is 115 ms on mobile, so the site responds quickly once it has loaded."
+    }
+  ],
+  "findings": [
+    {
+      "rank": 1,
+      "title": "Slow mobile loading and shifting layout",
+      "impact": "High",
+      "category": "Performance",
+      "whatsWrong": "Real mobile users see a 6 s Largest Contentful Paint, a 0.92 layout shift score and a 1.9 s server response. The Core Web Vitals assessment fails.",
+      "whyItMatters": "Most guests browse on phones. Slow pages and jumping content cause mis-taps and abandoned bookings, and Google uses these signals in ranking.",
+      "fix": "Compress and properly size the hero image, set width and height on all images, reserve space for the slider, and review hosting and caching.",
+      "evidenceImage": "audit/01-mobile-speed.png",
+      "evidenceCaption": "PageSpeed Insights, mobile, 6 Dec 2026",
+      "roadmap": "week"
+    },
+    {
+      "rank": 2,
+      "title": "Unoptimised and poorly named images",
+      "impact": "High",
+      "category": "Performance",
+      "whatsWrong": "The site mixes WebP with heavy JPG and PNG files (room cards, rooftop bar photos, amenity icons). Many filenames such as img-45646.jpg describe nothing.",
+      "whyItMatters": "Large images are the most likely cause of the slow LCP, and descriptive filenames help image search.",
+      "fix": "Convert to WebP or AVIF, resize to display size, lazy-load below the fold and rename files descriptively.",
+      "evidenceImage": "audit/02-unoptimised-images.png",
+      "evidenceCaption": "PageSpeed image diagnostics and DevTools Network panel",
+      "roadmap": "month"
+    },
+    {
+      "rank": 3,
+      "title": "Faulty canonical tag and duplicate homepage URLs",
+      "impact": "Medium",
+      "category": "SEO",
+      "whatsWrong": "The homepage canonical tag points to 'https://www.kingfishernest.com.php/', which is not the hotel's address. /index.php also loads separately with a 200 status.",
+      "whyItMatters": "Google treats the canonical as a hint about which URL to rank. A wrong one sends mixed signals and can weaken visibility for searches like 'hotels in Westlands Nairobi'.",
+      "fix": "Set the canonical to https://www.kingfishernest.com/, and update internal links to match.",
+      "evidenceImage": "audit/03-canonical.png",
+      "evidenceCaption": "SEO Meta plugin showing the canonical value, and the result of loading that URL",
+      "roadmap": "week"
+    },
+    {
+      "rank": 4,
+      "title": "Outdated content",
+      "impact": "Medium",
+      "category": "Content",
+      "whatsWrong": "The footer says 'Copyright 2025'. The offers dropdown lists 'Eggciting Easter', and one offer image is named for May 2025. Two venues are marked 'Coming Soon'.",
+      "whyItMatters": "Stale dates and expired offers make a hotel look inactive and weaken trust at the moment a guest is deciding.",
+      "fix": "Update the year automatically, remove expired offers and add launch dates or remove the Coming Soon venues.",
+      "evidenceImage": "audit/04-outdated.png",
+      "evidenceCaption": "Footer, offers dropdown and restaurant section",
+      "roadmap": "week"
+    },
+    {
+      "rank": 5,
+      "title": "Long page title and repetitive keyword copy",
+      "impact": "High",
+      "category": "SEO",
+      "whatsWrong": "The page title is 76 characters, which is longer than the roughly 60 that search results usually show, and it repeats 'Westlands Nairobi' twice. The homepage intro also strings together many near-identical keyword phrases such as 'luxury hotels in Westlands Nairobi' and 'luxury hotels in Nairobi Kenya'.",
+      "whyItMatters": "A cut-off title can reduce clicks from search, and repetitive keyword copy reads as unnatural to guests, which weakens trust at the first impression.",
+      "fix": "Shorten the title to about 60 characters, for example 'Kingfisher Nest Hotel | 4-Star Hotel in Westlands, Nairobi', and rewrite the intro in natural language, using each location phrase once.",
+      "evidenceImage": "audit/05-title-copy.png",
+      "evidenceCaption": "Google search result for the hotel and the homepage intro with repeated phrases highlighted",
+      "roadmap": "month"
+    },
+    {
+      "rank": 6,
+      "title": "Weak alt text and accessibility gaps",
+      "impact": "High",
+      "category": "Accessibility",
+      "whatsWrong": "All four hero banners use the alt text 'Slider'. The Nairobi Gateway offer image has the alt text 'Women's Wednesday', and some room alt text does not match the room names.",
+      "whyItMatters": "Screen reader users get no useful description, and search engines lose context for images.",
+      "fix": "Write short, accurate alt text for every meaningful image and mark decorative ones as empty.",
+      "evidenceImage": "audit/06-alt-text.png",
+      "evidenceCaption": "SEO Meta plugin showing alt text for the hero slider and a room card",
+      "roadmap": "month"
+    },
+    {
+      "rank": 7,
+      "title": "FAQ includes odd answers and sends guests to others",
+      "impact": "Low",
+      "category": "Content",
+      "whatsWrong": "The FAQ lists two safari companies among nearby 'historical sites' and recommends three outside restaurants while ignoring the hotel's own, The Perch and Xpress Go. The answers are written in a generic third-person style similar to booking site listings.",
+      "whyItMatters": "Inaccurate or generic answers reduce credibility and can point guests toward competitors at the point where they are deciding.",
+      "fix": "Rewrite the FAQ in the hotel's own voice with accurate local landmarks, feature the hotel's restaurants first, and check each claim against the amenities and offers pages.",
+      "evidenceImage": "audit/07-faq.png",
+      "evidenceCaption": "FAQ section with the historical sites and nearby restaurants answers highlighted",
+      "roadmap": "month"
+    },
+    {
+      "rank": 8,
+      "title": "Key pages missing from the main menu and untidy links",
+      "impact": "Low",
+      "category": "UX",
+      "whatsWrong": "The header menu leaves out About us, Hotel Amenities and Loyalty Programs, which appear only in the footer. The LinkedIn link still carries an admin parameter ('?viewAsMember=true'), and the footer's site links sit under a heading called 'Help us'.",
+      "whyItMatters": "Guests may never find pages that support booking decisions, such as amenities and the loyalty programme, and untidy links make the site look less cared for.",
+      "fix": "Add the missing pages to the main menu or a 'More' menu, clean the social URLs, and rename the footer heading to 'Quick Links'.",
+      "evidenceImage": "audit/08-navigation.png",
+      "evidenceCaption": "Header and footer menus side by side, with the missing pages circled",
+      "roadmap": "later"
+    },
+    {
+      "rank": 9,
+      "title": "Restaurant menus are locked in PDF files",
+      "impact": "Medium",
+      "category": "UX",
+      "whatsWrong": "The restaurant menus open as PDF files instead of web pages. On mobile they need pinching and zooming and take 3 seconds to load. The text can't be selected.",
+      "whyItMatters": "Guests choose where to eat by looking at the menu, and PDFs are slow and hard to read on phones, can't be translated or read by screen readers easily, and don't help the pages rank in search.",
+      "fix": "Publish each menu as a web page with text, prices and dietary labels, and keep a compact PDF only as a download option.",
+      "evidenceImage": "audit/09-pdf-menus.png",
+      "evidenceCaption": "Restaurant menu opening as a PDF on mobile",
+      "roadmap": "month"
+    },
+    {
+      "rank": 10,
+      "title": "Site is not yet prepared for AI agents",
+      "impact": "Low",
+      "category": "Performance",
+      "whatsWrong": "PageSpeed's experimental Agentic Browsing category shows 0/4.  no llms.txt file. This category has no 0-100 score and the standards are still emerging.",
+      "whyItMatters": "AI assistants and agents may increasingly help travelers research and book hotels. A site that is stable and well structured is easier for them to read and use.",
+      "fix": "Fix the layout shifts and accessibility basics first, then add an llms.txt file, and re-run the category .",
+      "evidenceImage": "audit/10-agentic-browsing.png",
+      "evidenceCaption": "PageSpeed Insights, Agentic Browsing category, 0/4 (experimental)",
+      "roadmap": "later"
+    },
+    {
+      "rank": 11,
+      "title": "Missing and generic image descriptions",
+      "impact": "High",
+      "category": "Accessibility",
+      "whatsWrong": "Lighthouse flags three images with no alt text, including the two icons inside the mobile menu button and the footer logo link. All six homepage banners use the generic alt text 'Slider', the Nairobi Gateway offer image is described as 'Women's Wednesday', and the five room images use old names such as 'Superior Studio'. The HTML element also has no language attribute.",
+      "whyItMatters": "Screen reader users may not be able to identify the mobile menu button or the footer logo link, and they get no useful description of the hotel's main images. Search engines also lose context for image search.",
+      "fix": "Add a text label to the menu button (for example aria-label='Open menu'), name the logo link 'Kingfisher Nest Hotel home', replace 'Slider' with real descriptions, update the room image names, and add lang='en' to the html tag.",
+      "evidenceImage": "audit/11-alt-text.png",
+      "evidenceCaption": "Lighthouse accessibility audit listing three images without alt text, plus six banners with the alt text 'Slider'",
+      "roadmap": "month"
+    },
+    {
+      "rank": 12,
+      "title": "Heading levels skip, weakening page structure",
+      "impact": "Low",
+      "category": "Accessibility",
+      "whatsWrong": "PageSpeed Insights flags headings that are not in descending order. Room names and offer titles use H4, the 'Coming Soon' labels use H6 and the FAQ questions use H5, without the levels in between.",
+      "whyItMatters": "Screen reader users move through a page by headings. A jumbled outline makes it harder to understand the layout and find sections like rooms or restaurants.",
+      "fix": "Use one H1, H2 for each main section, H3 for items within it, and use styling, not heading levels, to control text size.",
+      "evidenceImage": "audit/12-heading-order.png",
+      "evidenceCaption": "PageSpeed Insights heading order audit and the page's heading outline",
+      "roadmap": "later"
+    },
+    {
+      "rank": 13,
+      "title": "Avoidable page weight from images and third-party scripts",
+      "impact": "Medium",
+      "category": "Performance",
+      "whatsWrong": "PageSpeed estimates about 600 KiB of savings from images, where some files are still JPG and the hero banner is served larger than it displays. It also flags about 148 KiB of unused JavaScript, all from Google Tag Manager and an Ads tag, and about 30 KiB of unused CSS.",
+      "whyItMatters": "Every extra kilobyte slows loading on mobile data, which adds to the 4 s mobile LCP. If the site runs Google Ads, paid visitors also arrive at a slow page.",
+      "fix": "Convert images to WebP or AVIF with responsive sizes, review the tags in the Tag Manager container and delay non-essential ones until after the page loads, and remove unused CSS.",
+      "evidenceImage": "audit/13-page-weight.png",
+      "evidenceCaption": "PageSpeed image delivery and unused JavaScript diagnostics with estimated savings",
+      "roadmap": "month"
+    }
+  ],
+  "roadmap": {
+    "week": {
+      "label": "Fix this week",
+      "description": "Quick wins with high visibility"
+    },
+    "month": {
+      "label": "Fix this month",
+      "description": "Needs content or design work"
+    },
+    "later": {
+      "label": "Later",
+      "description": "Polish and long-term improvements"
+    }
+  },
+  "closing": {
+    "heading": "Want an audit like this for your business?",
+    "text": "I review websites, rank the fixes by impact and help implement them.",
+    "buttonLabel": "Get in touch",
+    "buttonUrl": "mailto:mugambijames96@gmail.com"
+  }
+}
