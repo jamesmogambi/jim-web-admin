@@ -30,7 +30,20 @@ export default function AuditPage() {
   };
 
   return (
-    <main className="audit">
+    <>
+      <nav className="navbar" role="navigation" aria-label="Main navigation">
+        <a href="/" className="logo" aria-label="James Mogambi - Home">
+          JAMES<span>.</span>MOGAMBI
+        </a>
+        <div className="nav-links">
+          <a href="/">Home</a>
+          <a href="/#projects">Projects</a>
+          <a href="/#contact" className="nav-contact">
+            Let&apos;s talk <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+      <main className="audit">
       <header className="audit-header">
         <h1>{data.meta.title}</h1>
         <p className="audit-meta">
@@ -202,6 +215,7 @@ export default function AuditPage() {
           <img src={`/${lightbox}`} alt="Evidence" />
         </div>
       )}
-    </main>
+      </main>
+    </>
   );
 }
