@@ -98,7 +98,7 @@ const projects = [
     title: "Mini Website Audit — Kingfisher Nest Hotel",
     category: "SEO & Performance Audit",
     description:
-      "Independent website audit of Kingfisher Nest Hotel, WEstlands — ranked 13 fixes by impact on bookings and visibility, covering Core Web Vitals, SEO, accessibility, UX, and content. Includes PageSpeed scores, evidence screenshots, filterable findings, and a priority roadmap.",
+      "Independent website audit of Kingfisher Nest Hotel, Westlands — ranked 13 fixes by impact on bookings and visibility, covering Core Web Vitals, SEO, accessibility, UX, and content. Includes PageSpeed scores, evidence screenshots, filterable findings, and a priority roadmap.",
     tech: [
       "PageSpeed Insights",
       "Chrome DevTools ( Network)",
@@ -114,6 +114,36 @@ const projects = [
     checklistLabel: "Audit Report",
     thumbnail: "/thumbnails/kingfisher-nest-mini-audit-thumbnail.png",
     thumbnailFallback: "linear-gradient(135deg, #4a7c59, #34a853)",
+  },
+  {
+    number: "06",
+    title: "Amani Clinic — Patient-Ready Clinic Website",
+    category: "Healthcare / Next.js Build",
+    description:
+      "Rebuilt a Bootstrap clinic template into a 15-page Next.js 16 site that helps " +
+      "patients find the right doctor, understand services and book an appointment " +
+      "from any device. Healthcare-grade SEO (structured data for the clinic, " +
+      "physicians, services and FAQs) makes every page eligible for rich search " +
+      "results, while a data-driven content layer lets the team add doctors, " +
+      "departments and testimonials without touching page code and is ready to plug " +
+      "into a CMS. Shipped with a pre-launch QA checklist covering accessibility, " +
+      "Core Web Vitals and security headers.",
+    tech: [
+      "Next.js 16",
+      "TypeScript",
+      // "Tailwind CSS 4",
+      "Bootstrap 5",
+      "JSON-LD / Schema.org",
+      "SEO",
+      "Motion (Framer Motion)",
+      "App Router",
+      "Responsive Design",
+    ],
+    link: "https://amani-care-clinic.vercel.app/",
+    checklist:
+      "https://drive.google.com/file/d/1UPzn5tDyCce3N1FQfikyica8ErYmbTrU/view?usp=sharing",
+    thumbnail: "/thumbnails/amani-care-clinic-thumbnail.png",
+    thumbnailFallback: "linear-gradient(135deg, #0ea5a4, #38bdf8)",
   },
 ];
 
@@ -590,7 +620,7 @@ export default function Home() {
           <li>Attended University of Eldoret, Computer Science</li>
           <li>
             <a
-              href="https://coursera.org/share/a3a2883681e4192c138058d81bbb6342"
+              href="https://coursera.org/share/ae9dee6a658eb5a383de4362ae83eb3e"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -635,8 +665,8 @@ function getServiceIcon(name: string) {
         fill="none"
         stroke="currentColor"
         strokeWidth="1.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         aria-hidden="true"
       >
         <polyline points="16 18 22 12 16 6" />
@@ -651,8 +681,8 @@ function getServiceIcon(name: string) {
         fill="none"
         stroke="currentColor"
         strokeWidth="1.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         aria-hidden="true"
       >
         <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
@@ -682,7 +712,7 @@ function getServiceIcon(name: string) {
         xmlns="http://www.w3.org/2000/svg"
         fill="none"
         viewBox="0 0 24 24"
-        stroke-width="1.2"
+        strokeWidth="1.2"
         stroke="currentColor"
         // className="size-6"
       >
@@ -701,8 +731,8 @@ function getServiceIcon(name: string) {
         fill="none"
         stroke="currentColor"
         strokeWidth="1.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         aria-hidden="true"
       >
         <circle cx="9" cy="21" r="1" />
@@ -717,7 +747,7 @@ function getServiceIcon(name: string) {
         xmlns="http://www.w3.org/2000/svg"
         fill="none"
         viewBox="0 0 24 24"
-        stroke-width="1.5"
+        strokeWidth="1.5"
         stroke="currentColor"
       >
         <path
@@ -735,8 +765,8 @@ function getServiceIcon(name: string) {
         fill="none"
         stroke="currentColor"
         strokeWidth="1.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         aria-hidden="true"
       >
         <path d="M3 11l18-5v12L3 13v-2z" />
@@ -751,8 +781,8 @@ function getServiceIcon(name: string) {
         fill="none"
         stroke="currentColor"
         strokeWidth="1.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         aria-hidden="true"
       >
         <path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
